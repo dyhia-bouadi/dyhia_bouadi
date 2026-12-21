@@ -23,7 +23,7 @@ class Dyhia:
         }
 
     def fun_fact(self):
-        return "I turn JSON files into star schemas for fun... 🤓"
+        return "Curious by nature, always learning 🚀... 🤓"
 ```
 
 ## Tech Stack
