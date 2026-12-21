@@ -17,7 +17,7 @@ class Dyhia:
 
     def currently(self):
         return {
-            "learning" : ["Spark Declarative Pipelines", "Data Modeling", "Cloud Architecture"],
+            "learning" : ["Data Warehousing","Data Pipelines","Data Modeling", "Cloud Architecture"],
             "building" : "Something awesome... 👀",
             "open_to"  : "Data Engineering roles and collaborations on data & cloud projects "
         }
